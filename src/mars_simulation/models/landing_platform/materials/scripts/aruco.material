@@ -1,0 +1,13 @@
+material PlatformTop
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture platform_top.png
+      }
+    }
+  }
+}
